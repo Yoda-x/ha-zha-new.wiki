@@ -1,6 +1,8 @@
 Welcome to the ha-zha-new wiki!
 
 ## Pairing Tradfri Wireless dimmer
+**paring is somehow tricky and may not work on the first try**
+
 unpair first: 4x quick clicks
  
 permit join
