@@ -1,5 +1,6 @@
 Welcome to the ha-zha-new wiki!
-
+## Problems installing my zigpy/bellows with pip3
+see [issue](https://github.com/Yoda-x/ha-zha-new/issues/22)
 ## Pairing Tradfri Wireless dimmer
 **paring is somehow tricky and may not work on the first try**
 
