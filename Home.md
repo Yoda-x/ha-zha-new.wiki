@@ -22,3 +22,29 @@ permit join
 pair: 
 * keep button pressed until light blinks 3x  
 * click every second to keep sensor awake, until two(magnet/motion), three/four (ht/weather)  new entities show up in HASS
+
+## Pairing lumi.sensor_86sw2
+easy, just keep one switch pushed until both leds blink, then just wait
+
+## configuration.yaml
+<pre>
+zha_new:
+  usb_path: /dev/ttyUSB0
+  database_path: /home/homeassistant/.homeassistant/zigbee.db
+  device_config: 
+# temp/humidity sensor        
+    "00:15:8d:00:01:6f:fa:50-1":
+      type: sensor
+      in_cluster: [0x0000, 0x0001, 0x0003, 0x0009, 0xff01 , 0xffff]
+      config_report:
+        - [ 0x0405, 0, 60, 3600, 5]
+        - [ 0x0402, 0, 60, 3600, 5]
+</pre>
+* 00:15:8d:00:01:6f:fa:50-1 -> `<ieee>-<endpoint>`
+* type: can be sensor, binary_sensor, light, switch
+* in_cluster: allowed clusters from list of existing clusters; as not all clusters are useful; extend existing hardcoded profile
+* out_cluster: allowed clusters from list of existing clusters; as not all clusters are useful; extend existing hardcoded profile
+* config_report: is a list of lists [cluster_id, attribute_id, min_time, max_time, min_changed value]
+* model: overwrite/set model name (basic cluster, attribute #5)
+* manufacturer: overwrite/set manufacturer name (basic cluster, attribute #4)
+* template: uses a DH file to set the above options or do other device specific stuff
