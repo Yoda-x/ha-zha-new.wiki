@@ -3,5 +3,7 @@
 
 * [UG100, EZSP reference](https://www.silabs.com/documents/public/user-guides/ug100-ezsp-reference-guide.pdf)
 
+* [Telegesis R309 reference](https://www.silabs.com/documents/public/application-notes/TG-APP-0024r3-UsingR3xxFirmwareinaHomeAutomationNetwork.pdf) non EZSP
+
 ## Zigbee Org
 * [ZigBee Cluster Library Specification Rev 6](http://www.zigbee.org/~zigbeeor/wp-content/uploads/2014/10/07-5123-06-zigbee-cluster-library-specification.pdf)
