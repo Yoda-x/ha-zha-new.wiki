@@ -3,7 +3,7 @@ Welcome to the ha-zha-new wiki!
 see [issue](https://github.com/Yoda-x/ha-zha-new/issues/22)
 
 ## Paring INNR RB 148
-use the Tradfri_bulb template, same issue as with the tradfri bulbs
+no template needed, 
 
 ## Pairing Tradfri Wireless dimmer
 **paring is somehow tricky and may not work on the first try**
