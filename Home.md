@@ -1,4 +1,16 @@
 Welcome to the ha-zha-new wiki!
+## using the topology map
+run inside the .homeassistant directory 
+
+`python3 zigbee2dot.py > topo.dot`
+
+and copy the content of topo.dot to an[ online viewer]( http://webgraphviz.com/) or use a local version:
+This is my home topology:
+![](https://raw.githubusercontent.com/wiki/Yoda-x/ha-zha-new/image/topo.png)
+
+## List of events and how to use them
+TBD
+
 ## Problems installing my zigpy/bellows with pip3
 see [issue](https://github.com/Yoda-x/ha-zha-new/issues/22)
 
