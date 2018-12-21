@@ -1,4 +1,18 @@
 Welcome to the ha-zha-new wiki!
+
+## python tuning for HASS
+I use the cset command with rasbian to use exclusive one core for the HASS program.
+This has the adavantage, that no other process can use this cpu and there are no context switches to other cpus for HASS.
+Also no other processes like DB's during a cleanup/compression run can take all resources. 
+
+Preserve one core (here core 3):
+
+`cset set -v  --cpu 3 --mem 0 --set ha --cpu_exclusive`
+
+assign the HASS process to cset 'ha':
+
+`cset proc --move --toset=ha --threads  --pid $(ps ax|grep hass|grep -v grep| awk '{print $1}')`
+
 ## using the topology map
 run inside the .homeassistant directory 
 
