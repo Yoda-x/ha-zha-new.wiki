@@ -7,3 +7,4 @@
 
 ## Zigbee Org
 * [ZigBee Cluster Library Specification Rev 6](http://www.zigbee.org/~zigbeeor/wp-content/uploads/2014/10/07-5123-06-zigbee-cluster-library-specification.pdf)
+* [Lighting-OccupancyDevice-Specification-V1.0.pdf](http://www.zigbee.org/wp-content/uploads/2017/12/docs-15-0014-05-0plo-Lighting-OccupancyDevice-Specification-V1.0.pdf)
